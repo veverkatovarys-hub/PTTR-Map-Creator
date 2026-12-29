@@ -1,0 +1,92 @@
+{
+ "50": {
+  "category": "Chodba: velk\u00e1 v\u011bc",
+  "turn": 0,
+  "gap": 1.0
+ },
+ "51": {
+  "category": "Cela: postel",
+  "turn": 0,
+  "gap": 1.0
+ },
+ "52": {
+  "category": "M\u0159\u00ed\u017e (nepou\u017e\u00edvat)",
+  "turn": 0,
+  "gap": 1.0
+ },
+ "53": {
+  "category": "Chodba: velk\u00e1 v\u011bc",
+  "turn": 0,
+  "gap": 1.0
+ },
+ "54": {
+  "category": "Cela: st\u016fl/lavice",
+  "turn": 0,
+  "gap": 1.0
+ },
+ "55": {
+  "category": "Cela: z\u00e1chod/umyvadlo",
+  "turn": 0,
+  "gap": 1.0
+ },
+ "56": {
+  "category": "Cela: z\u00e1chod/umyvadlo",
+  "turn": 0,
+  "gap": 1.0
+ },
+ "57": {
+  "category": "Nepou\u017e\u00edvat",
+  "turn": 0,
+  "gap": 1.0
+ },
+ "87": {
+  "category": "Cela: st\u016fl/lavice",
+  "turn": 0,
+  "gap": 1.0
+ },
+ "88": {
+  "category": "Chodba: velk\u00e1 v\u011bc",
+  "turn": 0,
+  "gap": 1.0
+ },
+ "89": {
+  "category": "Chodba: velk\u00e1 v\u011bc",
+  "turn": 0,
+  "gap": 1.0
+ },
+ "91": {
+  "category": "Cela: st\u016fl/lavice",
+  "turn": 0,
+  "gap": 1.0
+ },
+ "92": {
+  "category": "Chodba: velk\u00e1 v\u011bc",
+  "turn": 0,
+  "gap": 1.0
+ },
+ "93": {
+  "category": "Chodba: velk\u00e1 v\u011bc",
+  "turn": 0,
+  "gap": 1.0
+ },
+ "116": {
+  "category": "Nepou\u017e\u00edvat",
+  "turn": 0,
+  "gap": 1.0
+ },
+ "127": {
+  "category": "Nepou\u017e\u00edvat",
+  "turn": 0,
+  "gap": 1.0
+ },
+ "128": {
+  "category": "M\u0159\u00ed\u017e (nepou\u017e\u00edvat)",
+  "turn": 0,
+  "gap": 1.0
+ },
+ "129": {
+  "category": "M\u0159\u00ed\u017e (nepou\u017e\u00edvat)",
+  "turn": 0,
+  "gap": 1.0
+ }
+}
